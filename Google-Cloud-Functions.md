@@ -12,7 +12,7 @@ Select "Library"
 Inside that search for "Cloud Build API"
 Click on enable button
 ```
-Goto specific folder where you have main.py and requirements.txt
+Goto specific folder where you have **main.py** and **requirements.txt**
 ```
 cd [FOLDER_NAME]
 ```
