@@ -55,3 +55,11 @@ the following command:
 ```
 gcloud functions deploy [FUNCTION_NAME] --env-vars-file .env.yaml --runtime python37 --trigger-http
 ```
+
+## Schedule Cloud Functions [_No need to learn as of now but we should know_]
+
+When you create a job using the gcloud command line, you use different commands for each target type. For sample command lines, click on the target links below:
+
+1. HTTP
+2. Pub/Sub
+3. App Engine HTTP
